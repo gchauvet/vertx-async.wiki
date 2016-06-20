@@ -3,10 +3,10 @@
 ##Classes
 | Name |
 | --- |
-| [DefaultAsyncResult](DefaultAsyncResult.md) |
-| [AsyncResultHandlerWrapper](AsyncResultHandlerWrapper.md) |
-| [CollectionsAsync](CollectionsAsync.md) |
-| [FlowsAsync](FlowsAsync.md) |
+| [DefaultAsyncResult](DefaultAsyncResult) |
+| [AsyncResultHandlerWrapper](AsyncResultHandlerWrapper) |
+| [CollectionsAsync](CollectionsAsync) |
+| [FlowsAsync](FlowsAsync) |
 
 ---
 
